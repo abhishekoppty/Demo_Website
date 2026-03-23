@@ -1,0 +1,568 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+.header {
+    position: fixed;   
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding: 10px 80px;
+    background: rgba(255, 255, 255, 0.95); 
+}
+
+.logo {
+    font-size: 38px;
+    font-weight: 300;
+    padding-right: 550px;
+}
+
+.nav {
+    display: flex;
+    gap: 35px;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.nav a:hover {
+    color: #8cc63f;
+} 
+
+.icons {
+    display: flex;
+    gap: 30px;
+    padding-left: 70px; 
+}
+.icons i {
+    font-size: 20px;
+    color: #333;
+    cursor: pointer;
+}
+
+.icons i:hover {
+    color: #8cc63f;
+} 
+
+.hero {
+    height: 100vh;
+    background-image: url("https://bridge71.qodeinteractive.com/wp-content/uploads/2016/07/main-home-slider-image-1.jpg");
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+} 
+
+.hero-img {
+    width: 200px;
+    margin-bottom: 25px;
+    opacity: 0.9;
+}
+
+.hero h1 {
+    font-size: 80px;
+    font-weight: 300;
+    margin-bottom: 20px;
+} 
+
+.hero p {
+    font-size: 20px;
+    color: #666;
+    margin-bottom: 40px;
+} 
+
+.hero button {
+    padding: 16px 45px;
+    border: none;
+    background: #8cc63f;
+    color: white;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero button:hover {
+    background: #6ea82f;
+} 
+
+
+.eat-section {
+    width: 100%;
+    padding: 180px 20px;   
+    text-align: center;
+    background: #ffffff;   
+}
+
+
+.eat-icon {
+    width: 150px;
+    opacity: 0.7;
+    margin-bottom: 30px;
+}
+
+.eat-section h2 {
+    font-size: 80px;   
+    font-weight: 300;
+    color: #2b2b2b;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+.eat-section p {
+    font-size: 20px;
+    color: #777;
+}
+
+.eat-cards {
+    display: flex;
+    gap: 40px;
+    margin-top: 80px;
+    justify-content: center;
+    padding: 0 60px;
+}
+
+.eat-card {
+    width: 50%;
+    text-align: center;
+}
+
+.eat-card img {
+    width: 100%;
+    border-radius: 4px;
+    margin-bottom: 25px;
+}
+
+.eat-card h3 {
+    font-size: 26px;
+    font-weight: 500;
+    margin-bottom: 15px;
+    color: #2b2b2b;
+}
+
+.eat-card p {
+    font-size: 16px;
+    color: #777;
+}
+
+.blog-section {
+    width: 100%;
+    padding: 120px 60px;
+    background-image: url("https://bridge71.qodeinteractive.com/wp-content/uploads/2016/07/main-home-parallax-1.jpg");
+}
+
+.blog-header {
+    text-align: center;
+}
+
+.blog-header h2 {
+    font-size: 60px;
+    font-weight: 300;
+    margin-bottom: 20px;
+    color: #2b2b2b;
+}
+
+.blog-header p {
+    font-size: 18px;
+    color: #777;
+    margin-bottom: 70px;
+}
+
+.blog-cards {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    
+}
+
+.blog-card {
+    background: #fff;
+    padding: 40px 30px;
+    width: 25%;
+    height: 250px;
+}
+
+.blog-card h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: #2b2b2b;
+}
+
+.blog-card p {
+    font-size: 15px;
+    color: #777;
+    margin-bottom: 30px;
+}
+
+.blog-footer {
+    display: flex;
+    font-size: 13px;
+    color: #999;
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+}
+
+.author {
+    display: flex;
+    gap: 10px;
+}
+
+.author img {
+    width: 35px;
+    height:35px;
+}
+
+.date {
+    padding-left: 20px;
+}
+
+.blog-btn {
+    text-align: center;
+    margin-top: 60px;
+}
+
+.blog-btn button {
+    padding: 15px 40px;
+    border: none;
+    background: #8cc63f;
+    color: white;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.blog-btn button:hover {
+    background: #6ea82f;
+}
+
+.products-section {
+    padding: 120px 60px;
+    text-align: center;
+    background: #fff;
+    
+}
+
+.products-header img {
+    width: 120px;
+    opacity: 0.7;
+    margin-bottom: 20px;
+}
+
+.products-header h2 {
+    font-size: 60px;
+    font-weight: 300;
+    margin-bottom: 20px;
+}
+
+.products-header p {
+    font-size: 18px;
+    color: #777;
+    margin-bottom: 70px;
+}
+
+.products-grid {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.product-card {
+    width: 22%;
+    text-align: center;
+}
+
+.product-card img {
+    width: 100%;
+    padding: 40px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+.product-card h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.product-card p {
+    font-size: 14px;
+}
+
+.facts {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    padding-right: 100px;
+    gap: 300px ;
+    background: #f9f9f9;
+}
+
+.left {
+    width: 50%;
+}
+
+.left img {
+    width: 150%;
+    border-radius: 6px;
+}
+
+.right {
+    width: 50%;
+}
+
+.right h2 {
+    font-size: 55px;
+    font-weight: 300;
+    margin-bottom: 30px;
+}
+
+
+.right p {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 6px;
+    font-size: 16px;
+}
+
+.bar {
+    height: 8px;
+    background: #e5e5e5;
+    margin-bottom: 25px;
+    
+}
+
+.fill {
+    height: 100%;
+    background: #8cc63f;
+    border-radius: 10px;
+}
+
+.brands {
+    display: flex;
+    align-items: center;
+    padding: 100px;
+    background: white;
+}
+
+.brands-left {
+    width: 50%;
+}
+
+.brands-left h2 {
+    font-size: 60px;
+    font-weight: 300;
+    margin-bottom: 50px;
+}
+
+.logos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.logos img {
+    width: 100%;
+    opacity: 0.9;   
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.brands-right {
+    width: 50%;
+}
+
+.brands-right img {
+    width: 75%;
+    padding-top: 130px;
+}
+
+.contact-section {
+    padding: 120px 80px;
+    background: #fff;
+}
+
+.contact-header {
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+.contact-header h2 {
+    font-size: 60px;
+    font-weight: 300;
+    margin-bottom: 20px;
+}
+
+.contact-header p {
+    font-size: 18px;
+    color: #777;
+}
+
+.contact-container {
+    display: flex;
+    gap: 80px;
+}
+
+.contact-left {
+    width: 45%;
+}
+
+.contact-left h3 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #2b2b2b;
+}
+
+.contact-left h3 span {
+    font-weight: bold;
+}
+
+.contact-left p {
+    font-size: 15px;
+    color: #777;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+.social-links h4 {
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.social-links .icons {
+    display: flex;
+    gap: 20px;
+}
+
+.social-links i {
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.social-links i:hover {
+    color: #8cc63f;
+}
+
+.contact-right {
+    width: 55%;
+}
+
+.contact-right form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-right input, .contact-right textarea {
+    padding: 18px;
+    border: none;
+    background: #f5f5f5;
+    font-size: 14px;
+    outline: none;
+    border-radius: 3px;
+}
+
+.contact-right textarea {
+    height: 150px;
+}
+
+.contact-right button {
+    width: 50%;
+    padding: 15px 40px;
+    border: none;
+    background: #8cc63f;
+    color: white;
+    border-radius: 30px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-right button:hover {
+    background: #6ea82f;
+}
+
+.location-section {
+    width: 100%;
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 500px;
+    filter: grayscale(100%);
+}
+
+.location-bottom {
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 100px;
+    background: #f5f5f5;
+}
+
+.location-bottom p {
+    font-size: 18px;
+    color: #555;
+}
+
+.location-bottom button {
+    padding: 15px 40px;
+    border: none;
+    background: #8cc63f;
+    color: white;
+    border-radius: 30px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.location-bottom button:hover {
+    background: #6ea82f;
+}
+
+.footer {
+    background: #2b2b2b;
+    color: #fff;
+    text-align: center;
+    padding-top: 100px;
+}
+
+.footer-content h2 {
+    font-size: 50px;
+    font-weight: 300;
+    margin-bottom: 40px;
+}
+
+.footer-icons {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin-bottom: 80px;
+}
+
+.footer-icons i {
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+    color: #ccc;
+}
+
+.footer-icons i:hover {
+    color: #8cc63f;
+}
+
+.footer-bottom {
+    border-top: 1px solid #444;
+    padding: 25px 0;
+    font-size: 14px;
+}
+
+
+
+
+
